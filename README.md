@@ -58,6 +58,16 @@ Simplehelp-Server-Docker/
 └── README.md
 ```
 
+## Server Deployment
+
+On a server, copy `compose.newvm.yaml` to `compose.yaml` in a folder of your choice, put a filled-in `.env` (from `.env.example`) beside it, and run Docker Compose from that folder:
+
+```bash
+cd <your-compose-folder>
+docker compose up -d      # first start
+docker compose restart    # restart later
+```
+
 ## Configuration
 
 The `compose.yaml` mounts `./opt/SimpleHelp/configuration` into the container. SimpleHelp stores its server configuration, SSL certificates, and backups here. This data persists across container restarts and rebuilds.
