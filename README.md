@@ -58,6 +58,15 @@ Simplehelp-Server-Docker/
 └── README.md
 ```
 
+## Production
+
+Prod runs from `/container/docker/simplehelpserver/`, using `compose.newvm.yaml` deployed there as `compose.yaml`, with its `.env` alongside it. Run Docker Compose from that folder:
+
+```bash
+cd /container/docker/simplehelpserver/
+docker compose restart
+```
+
 ## Configuration
 
 The `compose.yaml` mounts `./opt/SimpleHelp/configuration` into the container. SimpleHelp stores its server configuration, SSL certificates, and backups here. This data persists across container restarts and rebuilds.
